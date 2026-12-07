@@ -1,0 +1,21 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Downloaded videos & temp files
+downloads/
+*.mp4
+*.mp3
+*.webm
+*.tmp
+
+# Secrets (just in case)
+.env
+config.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
